@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project output
+output_pdfs/
+*.zip
+
+# Font files (downloaded at runtime)
+DejaVuSans.ttf
+DejaVuSans-Bold.ttf
+DejaVuSansMono.ttf
+DejaVuSansMono-Bold.ttf
+
+# Data (sensitive)
+data.xlsx
